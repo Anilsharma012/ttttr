@@ -1,0 +1,49 @@
+*Prompt:*
+
+Design a comprehensive mock test management system for a student LMS (Learning Management System) with the following features:
+
+1. *Sidebar Integration*:
+   - Create a button labeled "Mock Test" in the sidebar.
+   - Upon clicking the "Mock Test" button, display a div containing options for:
+     - Previous Year Papers
+     - Full Tests
+     - Series Tests
+     - Module Tests
+
+2. *Admin Management*:
+   - Enable admin functionalities to add, delete, and update all test types.
+   - Allow admins to manage the content and structure of the mock tests, ensuring ease of use for both admins and students.
+
+3. *Previous Year Papers*:
+   - When a student clicks on "Previous Year Papers", show options categorized by:
+     - Paper Wise
+     - Topic Wise
+   - Provide admin controls for editing and deleting papers in both categories.
+
+4. *Exam Categories*:
+   - In the "Paper Wise" section, list specific exams such as CAT, SNAP, XNAT, ZAT, etc.
+   - Enable students to click on an exam (e.g., CAT) to access different years (e.g., 2025).
+   - Admins should be able to add years and respective exams (e.g., 2025A, 2025B).
+
+5. *Exam Details*:
+   - Upon selecting a year (e.g., 2025A), display the declaration for the exam.
+   - Ensure that clicking on the declaration initiates the exam for the student.
+
+6. *Topic Wise Tests*:
+   - Provide a "Topic Wise" section where students can select subjects like Verbal, LRDI, Quant, etc.
+   - Allow admins to manage and update the topics and sub-topics within each subject (e.g., Grammar, Geometry, RC).
+
+7. *Sessional Tests*:
+   - Introduce a section for sessional tests categorized by years (e.g., 2024, 2025).
+   - Within each year, allow the addition of various test names.
+   - Ensure that clicking on a test name initiates the exam similar to the mock tests.
+
+8. *Dashboard Display*:
+   - Integrate all functionalities into the user dashboard, ensuring all data is saved comprehensively in the database.
+   - Provide an intuitive interface for students to navigate through the mock tests and exams.
+
+9. *Professional Implementation*:
+   - Develop the system in a professional manner, ensuring all features are user-friendly and accessible.
+   - Validate that all components are seamlessly integrated and function as intended.
+
+The goal is to create a user-friendly mock test management system that allows students to access and manage their tests easily while giving admins full control over the content and structure.
